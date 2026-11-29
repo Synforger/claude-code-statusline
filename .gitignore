@@ -1,3 +1,5 @@
+.env
+/secrets/
 .tooling/local-ci/anon-words.txt
 *.swp
 .DS_Store
